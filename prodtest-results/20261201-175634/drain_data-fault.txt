@@ -1,2 +1,0 @@
-pod "coredb-data-2" deleted
-pod "coredb-data-2" deleted
