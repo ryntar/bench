@@ -1,0 +1,7 @@
+http://localhost:30920 threads=8 cache=false: qps=2175 p50=2.45ms p99=14.03ms p99.9=107.22ms errors=1
+  error kinds: map[404:search_context_missing_exception:1]
+  aggs_filtered    qps=  323.9 p50=   1.77 p99=  10.25 p99.9=  94.27 err=0
+  aggs_heavy       qps=  217.8 p50=   5.25 p99=  18.33 p99.9= 100.03 err=0
+  fulltext         qps=  108.5 p50=   1.86 p99=  11.50 p99.9=1116.52 err=0
+  list50           qps= 1304.6 p50=   1.99 p99=  12.27 p99.9=  98.73 err=1
+  list50_owner     qps=  219.8 p50=   3.92 p99=  17.36 p99.9= 112.62 err=0

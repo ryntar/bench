@@ -1,0 +1,1 @@
+{"warm": {"text_hits10": {"client": 1.6095625032903627, "took": 0.0, "shard_query": 0.654096, "fetch": 0.177834}, "filter_sort": {"client": 1.6823749974719249, "took": 0.0, "shard_query": 0.7481915, "fetch": 0.17681249999999998}, "agg_size0": {"client": 4.212291496514808, "took": 3.0, "shard_query": 17.856432499999997, "fetch": 0.0}}}

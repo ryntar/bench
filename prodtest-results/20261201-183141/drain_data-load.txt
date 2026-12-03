@@ -1,0 +1,6 @@
+http://localhost:30920 threads=8 cache=false: qps=1921 p50=2.61ms p99=17.86ms p99.9=99.18ms errors=0
+  aggs_filtered    qps=  286.6 p50=   1.84 p99=  15.13 p99.9=  87.14 err=0
+  aggs_heavy       qps=  192.6 p50=   5.12 p99=  22.49 p99.9= 109.68 err=0
+  fulltext         qps=   95.8 p50=   2.06 p99=  16.70 p99.9=1118.54 err=0
+  list50           qps= 1153.0 p50=   2.13 p99=  16.57 p99.9=  91.11 err=0
+  list50_owner     qps=  193.4 p50=   4.08 p99=  19.85 p99.9= 106.78 err=0

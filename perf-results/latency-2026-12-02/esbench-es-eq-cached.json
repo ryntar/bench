@@ -1,0 +1,1 @@
+{"cached": {"text_hits10": {"client": 1.1122289943159558, "took": 0.0, "shard_query": 0.6199520000000001, "fetch": 0.111958}, "filter_sort": {"client": 1.365771000564564, "took": 0.0, "shard_query": 0.689166, "fetch": 0.12600050000000002}, "agg_size0": {"client": 0.9683750031399541, "took": 0.0, "shard_query": 17.889769, "fetch": 0.0}}}

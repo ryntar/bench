@@ -1,0 +1,5 @@
+{"coldpage": {"text_hits10": {"client": 9.066791011719033, "took": 3}, "filter_sort": {"client": 4.282207999494858, "took": 2}, "agg_size0": {"client": 7.244666994665749, "took": 5}}}
+{"coldpage": {"text_hits10": {"client": 7.899208998424001, "took": 2}, "filter_sort": {"client": 4.445500002475455, "took": 3}, "agg_size0": {"client": 5.929541992372833, "took": 4}}}
+{"coldpage": {"text_hits10": {"client": 10.413915995741263, "took": 5}, "filter_sort": {"client": 5.0784170016413555, "took": 2}, "agg_size0": {"client": 10.227916005533189, "took": 7}}}
+{"coldpage": {"text_hits10": {"client": 7.095624998328276, "took": 1}, "filter_sort": {"client": 4.716459006885998, "took": 3}, "agg_size0": {"client": 5.138041989994235, "took": 4}}}
+{"coldpage": {"text_hits10": {"client": 9.544875007122755, "took": 4}, "filter_sort": {"client": 3.863750011078082, "took": 2}, "agg_size0": {"client": 6.993416987825185, "took": 5}}}

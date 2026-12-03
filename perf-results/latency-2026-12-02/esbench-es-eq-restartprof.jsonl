@@ -1,0 +1,5 @@
+{"coldprof": {"text_hits10": {"shard_query": 65.935934, "fetch": 30.090554}, "filter_sort": {"shard_query": 19.328127, "fetch": 2.533585}, "agg_size0": {"shard_query": 196.377576, "fetch": 0.0}}}
+{"coldprof": {"text_hits10": {"shard_query": 48.752595, "fetch": 22.470801}, "filter_sort": {"shard_query": 21.35791, "fetch": 3.700335}, "agg_size0": {"shard_query": 105.371806, "fetch": 0.0}}}
+{"coldprof": {"text_hits10": {"shard_query": 47.170734, "fetch": 24.428385}, "filter_sort": {"shard_query": 19.486575, "fetch": 2.648876}, "agg_size0": {"shard_query": 127.22446, "fetch": 0.0}}}
+{"coldprof": {"text_hits10": {"shard_query": 85.896179, "fetch": 20.873093}, "filter_sort": {"shard_query": 47.560753, "fetch": 2.668584}, "agg_size0": {"shard_query": 158.441263, "fetch": 0.0}}}
+{"coldprof": {"text_hits10": {"shard_query": 50.140534, "fetch": 17.186632}, "filter_sort": {"shard_query": 16.882572, "fetch": 3.057918}, "agg_size0": {"shard_query": 203.614112, "fetch": 0.0}}}
