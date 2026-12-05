@@ -44,6 +44,9 @@ stop() {
 
 start() {
   stop
+  # A process started from Terminal/tmux on macOS gets a soft limit of 256 open files; a search engine
+  # keeps far more segment files open (ES asks for 65535). Both engines inherit this limit.
+  ulimit -n 65536 2>/dev/null || ulimit -n "$(sysctl -n kern.maxfilesperproc)"
   local p
   for p in $ES_PORT $RYNTAR_PORT; do   # never benchmark someone else's server on our port
     if nc -z -G 1 127.0.0.1 "$p" 2>/dev/null; then echo "port $p is taken by another process" >&2; exit 1; fi
@@ -56,8 +59,11 @@ start() {
         > "$OUT/es-stdout.log" 2>&1
       PORT=$ES_PORT ;;
     ryntar)
-      RYNTAR_DESTRUCTIVE_REQUIRES_NAME=false nohup "$RYNTAR_BIN" --http-addr 127.0.0.1:$RYNTAR_PORT \
-        --data-dir "$WD/ryntar-data" --memory-limit "${MEM_GB}GB" > "$OUT/ryntar-server.log" 2>&1 &
+      # In its own session (setsid), like the daemonised ES: whatever kills tmux and this script's process
+      # group must not take the engine with it. exec keeps the pid, so $! is the server's pid.
+      RYNTAR_DESTRUCTIVE_REQUIRES_NAME=false nohup perl -MPOSIX -e 'POSIX::setsid(); exec @ARGV or die "exec: $!"' \
+        "$RYNTAR_BIN" --http-addr 127.0.0.1:$RYNTAR_PORT \
+        --data-dir "$WD/ryntar-data" --memory-limit "${MEM_GB}GB" > "$OUT/ryntar-server.log" 2>&1 < /dev/null &
       echo $! > "$WD/ryntar.pid"
       PORT=$RYNTAR_PORT ;;
     *) echo "engine: es or ryntar" >&2; exit 1 ;;

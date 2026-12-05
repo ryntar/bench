@@ -85,7 +85,10 @@ case ${1:-} in
   launch) launch ;;
   status) status ;;
   attach) exec tmux attach -t bench ;;
-  abort) tmux kill-session -t bench 2>/dev/null || true; "$HERE/mac-run.sh" stop; echo "aborted" ;;
+  abort) tmux kill-session -t bench 2>/dev/null || true
+         # Rally's actor processes outlive the tmux session: stop the ones of this run
+         [ -L "$CURRENT" ] && pkill -f -- "--report-file=$(readlink "$CURRENT")/" 2>/dev/null || true
+         "$HERE/mac-run.sh" stop; echo "aborted" ;;
   _run) run "$2" ;;
   *) sed -n '2,8p' "$0"; exit 1 ;;
 esac
