@@ -1,0 +1,185 @@
+WARNING: Unknown module: org.apache.arrow.memory.core specified to --add-opens
+[2026-12-04T20:37:29,236][INFO ][o.e.b.Elasticsearch      ] [bench-es] version[9.5.7], pid[22505], build[tar/d16690c781d994379d7d7be885c266543c2f6991/2026-11-19T00:34:54.990835033Z], OS[Mac OS X/27.2.1/aarch64], JVM[Oracle Corporation/OpenJDK 64-Bit Server VM/27.0.1.1/27.0.1.1+4-22]
+[2026-12-04T20:37:29,241][INFO ][o.e.b.Elasticsearch      ] [bench-es] JVM home [/Volumes/WD/es/elasticsearch-9.5.7/jdk.app/Contents/Home], using bundled JDK [true]
+[2026-12-04T20:37:29,241][INFO ][o.e.b.Elasticsearch      ] [bench-es] JVM arguments [-Des.networkaddress.cache.ttl=60, -Des.networkaddress.cache.negative.ttl=10, -XX:+AlwaysPreTouch, -Xss1m, -Djava.awt.headless=true, -Dfile.encoding=UTF-8, -Djna.nosys=true, -XX:-OmitStackTraceInFastThrow, -Dio.netty.noUnsafe=true, -Dio.netty.noKeySetOptimization=true, -Dio.netty.recycler.maxCapacityPerThread=0, --add-opens=org.apache.lucene.core/org.apache.lucene.codecs.lucene99=org.elasticsearch.server, --add-opens=org.apache.lucene.core/org.apache.lucene.codecs.hnsw=org.elasticsearch.server, --add-opens=org.apache.lucene.core/org.apache.lucene.internal.vectorization=org.elasticsearch.server, -Dlog4j.shutdownHookEnabled=false, -Dlog4j2.disable.jmx=true, -Dlog4j2.formatMsgNoLookups=true, -Djava.locale.providers=CLDR, -Dorg.apache.lucene.vectorization.upperJavaFeatureVersion=27, -Des.path.home=/Volumes/WD/es/elasticsearch-9.5.7, -Des.distribution.type=tar, -Des.java.type=bundled JDK, --enable-native-access=org.elasticsearch.nativeaccess,org.elasticsearch.foreign,org.apache.lucene.core, --enable-native-access=ALL-UNNAMED, --illegal-native-access=deny, -XX:ReplayDataFile=logs/replay_pid%p.log, -XX:CompileCommand=quiet, -XX:CompileCommand=dontinline,java.nio.*::putArray, -XX:CompileCommand=dontinline,java.nio.*::putBuffer, -XX:CompileCommand=dontinline,java.nio.*::getArray, -XX:+EnableDynamicAgentLoading, -Djdk.attach.allowAttachSelf=true, --patch-module=java.base=/Volumes/WD/es/elasticsearch-9.5.7/lib/entitlement-bridge/elasticsearch-entitlement-bridge-9.5.7.jar, --add-exports=java.base/org.elasticsearch.entitlement.bridge=org.elasticsearch.entitlement,java.logging,java.net.http,java.naming,jdk.net,jdk.zipfs,jdk.management.agent, -XX:+UseG1GC, -Djava.io.tmpdir=/var/folders/8t/3r41gv_j5wq87jty6z721jnc0000gn/T/elasticsearch-5403627151461112032, --add-modules=jdk.incubator.vector, -Dorg.apache.lucene.store.defaultReadAdvice=normal, -Dorg.apache.lucene.store.MMapDirectory.sharedArenaMaxPermits=1, --add-opens=java.base/java.nio=org.apache.arrow.memory.core,ALL-UNNAMED, --add-opens=java.base/jdk.internal.misc=ALL-UNNAMED, -XX:+HeapDumpOnOutOfMemoryError, -XX:+ExitOnOutOfMemoryError, -XX:ErrorFile=hs_err_pid%p.log, -Xlog:gc*,gc+age=trace,safepoint:file=gc.log:utctime,level,pid,tags:filecount=32,filesize=64m, -Xms4g, -Xmx4g, -Xms4g, -Xmx4g, -XX:MaxDirectMemorySize=2147483648, -XX:G1HeapRegionSize=4m, -XX:G1IHOP=30, -XX:G1ReservePercent=15, --module-path=/Volumes/WD/es/elasticsearch-9.5.7/lib, --add-modules=jdk.net, --add-modules=jdk.management.agent, --add-modules=ALL-MODULE-PATH, -Djdk.module.main=org.elasticsearch.server]
+[2026-12-04T20:37:29,242][INFO ][o.e.b.Elasticsearch      ] [bench-es] Default Locale [en_KG]
+[2026-12-04T20:37:29,300][INFO ][o.e.n.j.JdkVectorLibrary ] [bench-es] vec_caps=1
+[2026-12-04T20:37:29,319][INFO ][o.e.n.NativeAccess       ] [bench-es] Using native vector library; to disable start with -Dorg.elasticsearch.nativeaccess.enableVectorLibrary=false
+[2026-12-04T20:37:29,323][INFO ][o.e.n.j.JdkParquetRsLibrary] [bench-es] Loaded es_parquet_rs native library
+[2026-12-04T20:37:29,324][INFO ][o.e.n.NativeAccess       ] [bench-es] Loaded parquet-rs native library
+[2026-12-04T20:37:29,327][INFO ][o.e.n.NativeAccess       ] [bench-es] Using [jdk] native provider and native methods for [MacOS]
+[2026-12-04T20:37:29,386][INFO ][o.a.l.i.v.PanamaVectorizationProvider] [bench-es] Java vector incubator API enabled; uses preferredBitSize=128
+[2026-12-04T20:37:29,419][INFO ][o.e.b.Elasticsearch      ] [bench-es] Bootstrapping Entitlements
+[2026-12-04T20:37:31,367][INFO ][o.e.e.b.EntitlementBootstrap] [bench-es] Entitlement agent attached in [241ms] (attach=[120ms], loadAgent+detach=[121ms])
+[2026-12-04T20:37:31,424][INFO ][o.e.s.ESVectorizationProvider] [bench-es] Java vector incubator API enabled; uses preferredBitSize=128
+[2026-12-04T20:37:31,775][WARN ][o.e.g.CuVSGPUSupport     ] [bench-es] GPU based vector indexing is not supported on this platform; cuvs-java supports only Linux; cuvs-java supports only x86
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [repository-url]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [rest-root]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-core]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-redact]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-async-search]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [repository-s3]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-analytics]
+[2026-12-04T20:37:31,858][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-esql-core]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [lang-painless]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-autoscaling]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-ml]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-encryption]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-esql]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-ndjson]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-bzip2]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [legacy-geo]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [lang-mustache]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [logsdb]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [rank-rrf]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [analysis-common]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-http]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-netty-commons]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [workload-identity]
+[2026-12-04T20:37:31,859][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-azure]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [aggregations]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [ingest-common]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-identity-provider]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [frozen-indices]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [snapshot-repo-test-kit]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [ml-package-loader]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [kibana]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-ccr]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-esql-function-math]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-security]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-kibana]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [diskbbq]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [parent-join]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [repositories-metering-api]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [transform]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-compression-libs]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-zstd]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [repository-azure]
+[2026-12-04T20:37:31,860][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [spatial]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [apm]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-rollup]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-migrate]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [data-streams]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-stack]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [rank-eval]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [reindex]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [ingest-ip-location]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-gcs]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [blob-cache]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [searchable-snapshots]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-slm]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-watcher]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-csv]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-inference]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-voting-only-node]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-deprecation]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [user-agent]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-fleet]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-profiling]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-async]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-prometheus]
+[2026-12-04T20:37:31,861][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [lang-expression]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-ql]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-eql]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-monitoring]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-brotli]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-orc]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [search-business-rules]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-ent-search]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [secure-settings]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [health-shards-availability]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [transport-netty4]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-text-structure]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-shutdown]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-parquet]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [constant-keyword]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-snappy]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-logstash]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-graph]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [rank-vectors]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [counted-keyword]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-enrich]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [dot-prefix-validation]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [repository-gcs]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-otel-data]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [mapper-extras]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [mapper-version]
+[2026-12-04T20:37:31,862][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-s3]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [percolator]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [streams]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [gpu]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-geoip-enterprise-downloader]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-gzip]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [snapshot-based-recoveries]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [old-lucene-versions]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-ilm]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-parquet-rs]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-iceberg]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-aggregate-metric]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-downsample]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-write-load-forecaster]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [reindex-management]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [wildcard]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [ingest-attachment]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-apm-data]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-grpc]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [unsigned-long]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-sql]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [runtime-fields-common]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [esql-datasource-lz4]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [vector-tile]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [x-pack-kql]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [ingest-otel]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [dlm-frozen-transition]
+[2026-12-04T20:37:31,863][INFO ][o.e.p.PluginsService     ] [bench-es] loaded module [ip-location]
+[2026-12-04T20:37:31,864][INFO ][o.e.p.PluginsService     ] [bench-es] loaded plugin [analysis-icu]
+[2026-12-04T20:37:31,864][INFO ][o.e.p.PluginsService     ] [bench-es] loaded plugin [analysis-kuromoji]
+[2026-12-04T20:37:31,864][INFO ][o.e.p.PluginsService     ] [bench-es] loaded plugin [analysis-smartcn]
+[2026-12-04T20:37:31,864][INFO ][o.e.p.PluginsService     ] [bench-es] loaded plugin [analysis-nori]
+[2026-12-04T20:37:32,372][INFO ][o.e.e.NodeEnvironment    ] [bench-es] using [1] data paths, mounts [[/Volumes/WD (/dev/disk5s1)]], net usable_space [754.2gb], net total_space [931.3gb], types [apfs]
+[2026-12-04T20:37:32,372][INFO ][o.e.e.NodeEnvironment    ] [bench-es] heap size [4gb], compressed ordinary object pointers [true]
+[2026-12-04T20:37:32,377][INFO ][o.e.n.Node               ] [bench-es] node name [bench-es], node ID [PHeS6-7IR8204v-uYpdWOQ], cluster name [bench], roles [data_cold, data, remote_cluster_client, master, data_warm, data_content, transform, data_hot, ml, data_frozen, ingest]
+[2026-12-04T20:37:33,357][INFO ][o.e.f.FeatureService     ] [bench-es] Registered local node features [ES_V_8, ES_V_9, aggregate_metric_double.default_metric.deprecated, certificate_identity_field, cluster.reroute.ignores_metric_param, cluster.stats.source_modes, data_stream.failure_store, data_stream.modify.delete_index, data_stream.time_series.past_index_creation, downsample.cumulative_histogram_consecutive_resets_fix, inference.auth_poller.persistent_task, inference.ccm.cache, inference.ccm.enablement_service, inference.clear_preferences_cache, inference.elastic.reasoning_task_settings, inference.embedding_task_type, inference.endpoint.cache, inference.inference_index_doc_type, inference.internal_delete_endpoints_action, inference.metadata_field, inference.oauth2.token_cache, ingest.field_access_pattern, linear_retriever_supported, lucene_10_1_upgrade, lucene_10_upgrade, mapper.tsdb.metric_temporality_support, ml.components.reset, ml.info.model_platform_variant, reindex_management_endpoints, reindex_pit_search, reindex_relocate_on_shutdown, resolve_index_returns_mode, security.primary_encryption_key, security.queryable_built_in_roles, security_stats_endpoint, simulate.ignored.fields, snapshots.get.state_parameter, synonyms.multiple_sets_per_filter, vectors.indexing.gpu_monitoring]
+[2026-12-04T20:37:33,480][INFO ][o.e.i.r.RecoverySettings ] [bench-es] using rate limit [40mb] with [default=40mb, read=0b, write=0b, max=0b]
+[2026-12-04T20:37:33,552][INFO ][o.e.c.m.DataStreamGlobalRetentionSettings] [bench-es] Updated global default retention to [null]
+[2026-12-04T20:37:33,553][INFO ][o.e.c.m.DataStreamGlobalRetentionSettings] [bench-es] Updated global max retention to [null]
+[2026-12-04T20:37:33,553][INFO ][o.e.c.m.DataStreamGlobalRetentionSettings] [bench-es] Updated failures default retention to [30d]
+[2026-12-04T20:37:33,553][INFO ][o.e.c.m.DataStreamFailureStoreSettings] [bench-es] Updated data stream name patterns for enabling failure store to [[]]
+[2026-12-04T20:37:33,711][INFO ][o.e.x.e.d.c.ExternalSourceCacheService] [bench-es] External source cache initialized: total=[16.3mb], schema=[3.2mb], datasetAggregate=[335.5kb], listing=[12.7mb], fileMetadataMaxEntries=[100000], listingTTL=[30s]
+[2026-12-04T20:37:33,729][INFO ][o.e.x.s.Security         ] [bench-es] Security is disabled
+[2026-12-04T20:37:33,738][WARN ][stderr                   ] [bench-es] SLF4J(W): No SLF4J providers were found.
+[2026-12-04T20:37:33,738][WARN ][stderr                   ] [bench-es] SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+[2026-12-04T20:37:33,738][WARN ][stderr                   ] [bench-es] SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[2026-12-04T20:37:33,790][INFO ][o.e.t.a.APM              ] [bench-es] Sending apm metrics is disabled
+[2026-12-04T20:37:33,790][INFO ][o.e.t.a.APM              ] [bench-es] Sending apm tracing is disabled
+[2026-12-04T20:37:33,790][INFO ][o.e.t.a.APM              ] [bench-es] OTel audit log export is disabled
+[2026-12-04T20:37:33,899][INFO ][o.e.x.w.Watcher          ] [bench-es] Watcher initialized components at 2026-12-04T14:37:33.899Z
+[2026-12-04T20:37:33,913][INFO ][o.e.x.i.s.e.a.AuthorizationTaskExecutor] [bench-es] Authorization task executor EIS URL: [https://inference.us-east-1.aws.svc.elastic.cloud]
+[2026-12-04T20:37:33,913][INFO ][o.e.x.i.s.e.a.AuthorizationTaskExecutor] [bench-es] Starting authorization task executor
+[2026-12-04T20:37:33,940][INFO ][o.e.x.p.ProfilingPlugin  ] [bench-es] Profiling is enabled
+[2026-12-04T20:37:33,947][INFO ][o.e.x.p.ProfilingPlugin  ] [bench-es] profiling index templates will not be installed or reinstalled
+[2026-12-04T20:37:33,950][INFO ][o.e.x.c.t.YamlTemplateRegistry] [bench-es] Prometheus index template registry is enabled
+[2026-12-04T20:37:33,985][INFO ][o.e.x.o.OTelPlugin       ] [bench-es] OTel ingest plugin is enabled
+[2026-12-04T20:37:33,992][INFO ][o.e.x.c.t.YamlTemplateRegistry] [bench-es] OpenTelemetry index template registry is enabled
+[2026-12-04T20:37:34,002][INFO ][o.e.x.a.APMPlugin        ] [bench-es] APM ingest plugin is enabled
+[2026-12-04T20:37:34,013][INFO ][o.e.x.c.t.YamlTemplateRegistry] [bench-es] apm index template registry is enabled
+[2026-12-04T20:37:34,165][INFO ][o.e.t.n.NettyAllocator   ] [bench-es] creating NettyAllocator with the following configs: [name=elasticsearch_configured, chunk_size=1mb, suggested_max_allocation_size=1mb, factors={es.unsafe.use_netty_default_chunk_and_page_size=false, g1gc_enabled=true, g1gc_region_size=4mb}]
+[2026-12-04T20:37:34,186][INFO ][o.e.d.DiscoveryModule    ] [bench-es] using discovery type [single-node] and seed hosts providers [settings]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/Volumes/WD/es/elasticsearch-9.5.7/modules/x-pack-otel-data/protobuf-java-4.32.0.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+[2026-12-04T20:37:34,551][INFO ][o.e.n.Node               ] [bench-es] initialized
+[2026-12-04T20:37:34,552][INFO ][o.e.n.Node               ] [bench-es] starting ...
+[2026-12-04T20:37:35,384][INFO ][o.e.x.s.c.f.PersistentCache] [bench-es] persistent cache index loaded
+[2026-12-04T20:37:35,385][INFO ][o.e.x.d.l.DeprecationIndexingComponent] [bench-es] deprecation component started
+[2026-12-04T20:37:35,446][INFO ][o.e.t.TransportService   ] [bench-es] publish_address {127.0.0.1:9300}, bound_addresses {127.0.0.1:9300}
+[2026-12-04T20:37:35,484][INFO ][o.e.c.c.ClusterBootstrapService] [bench-es] this node has not joined a bootstrapped cluster yet; [cluster.initial_master_nodes] is set to [bench-es]
+[2026-12-04T20:37:35,487][INFO ][o.e.c.c.Coordinator      ] [bench-es] setting initial configuration to VotingConfiguration[PHeS6-7IR8204v-uYpdWOQ]
+[2026-12-04T20:37:35,552][WARN ][i.o.usage                ] [bench-es] OpenTelemetry API usage issue detected. To see more details, enable FINEST logging for io.opentelemetry.usage. Stacktraces are included to identify the offending call site.
+[2026-12-04T20:37:35,568][INFO ][o.e.c.s.MasterService    ] [bench-es] elected-as-master ([1] nodes joined in term 1)[_FINISH_ELECTION_, {bench-es}{PHeS6-7IR8204v-uYpdWOQ}{5-d-QLVsTi-3H5JByXaDCQ}{bench-es}{127.0.0.1}{127.0.0.1:9300}{cdfhilmrstw}{9.5.7}{8000099-9111002} completing election], term: 1, version: 1, delta: master node changed {previous [], current [{bench-es}{PHeS6-7IR8204v-uYpdWOQ}{5-d-QLVsTi-3H5JByXaDCQ}{bench-es}{127.0.0.1}{127.0.0.1:9300}{cdfhilmrstw}{9.5.7}{8000099-9111002}]}
+[2026-12-04T20:37:35,577][INFO ][o.e.c.c.CoordinationState] [bench-es] cluster UUID set to [bDCCliTQSfG3jEPWYaDrjQ]
+[2026-12-04T20:37:35,585][INFO ][o.e.c.s.ClusterApplierService] [bench-es] master node changed {previous [], current [{bench-es}{PHeS6-7IR8204v-uYpdWOQ}{5-d-QLVsTi-3H5JByXaDCQ}{bench-es}{127.0.0.1}{127.0.0.1:9300}{cdfhilmrstw}{9.5.7}{8000099-9111002}]}, term: 1, version: 1, reason: Publication{term=1, version=1}
+[2026-12-04T20:37:35,594][INFO ][o.e.c.c.NodeJoinExecutor ] [bench-es] node-join: [{bench-es}{PHeS6-7IR8204v-uYpdWOQ}{5-d-QLVsTi-3H5JByXaDCQ}{bench-es}{127.0.0.1}{127.0.0.1:9300}{cdfhilmrstw}{9.5.7}{8000099-9111002}] with reason [completing election]
+[2026-12-04T20:37:35,595][INFO ][o.e.h.AbstractHttpServerTransport] [bench-es] publish_address {127.0.0.1:9213}, bound_addresses {127.0.0.1:9213}
+[2026-12-04T20:37:35,595][INFO ][o.e.n.Node               ] [bench-es] started {bench-es}{PHeS6-7IR8204v-uYpdWOQ}{5-d-QLVsTi-3H5JByXaDCQ}{bench-es}{127.0.0.1}{127.0.0.1:9300}{cdfhilmrstw}{9.5.7}{8000099-9111002}{transform.config_version=10.0.0, xpack.installed=true, ml.config_version=12.0.0}

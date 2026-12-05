@@ -1,0 +1,2 @@
+geonames es store 2.8G
+pmc es store  20G

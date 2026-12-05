@@ -1,0 +1,83 @@
+#!/usr/bin/env bash
+# Rally on the Mac mini with both engines native and their data on the WD disk.
+#   mac-run.sh start es|ryntar    start one engine on an empty data directory
+#   mac-run.sh stop               stop both, keep nothing
+#   mac-run.sh race TRACK es|ryntar [extra esrally args]   start, race, stop
+# Same conditions for both: native process, data on /Volumes/WD, 4 GB (ES heap / ryntar --memory-limit),
+# empty data directory before each race. Stop Docker and anything heavy before a race.
+set -euo pipefail
+
+WD=/Volumes/WD
+ES_HOME=$WD/es/elasticsearch-9.5.7
+RYNTAR_BIN=${RYNTAR_BIN:-$HOME/Documents/ryntar/ryntar/target/release/ryntar-server}
+MEM_GB=${MEM_GB:-4}
+OUT=${OUT:-$HOME/Documents/ryntar/ryntar-bench/rally/mac-$(date +%F)}
+ES_PORT=9213
+RYNTAR_PORT=9312
+
+[ -d "$WD/rally-data" ] || { echo "WD disk is not mounted" >&2; exit 1; }
+
+wait_up() {
+  for _ in $(seq 1 180); do
+    curl -sf "http://127.0.0.1:$1/_cluster/health" >/dev/null && return 0
+    sleep 1
+  done
+  echo "engine on :$1 did not start" >&2; return 1
+}
+
+# Only the processes this script started (pid files on WD): other sessions may run their own
+# ryntar-server, Elasticsearch or Rally on this machine.
+stop() {
+  local f pid
+  for f in "$WD/es.pid" "$WD/ryntar.pid"; do
+    [ -f "$f" ] || continue
+    pid=$(cat "$f")
+    kill "$pid" 2>/dev/null || true
+    for _ in $(seq 1 60); do kill -0 "$pid" 2>/dev/null || break; sleep 1; done
+    kill -9 "$pid" 2>/dev/null || true
+    rm -f "$f"
+  done
+  rm -rf "$WD/es-data" "$WD/ryntar-data"
+  mkdir -p "$WD/es-data" "$WD/ryntar-data"
+}
+
+start() {
+  stop
+  local p
+  for p in $ES_PORT $RYNTAR_PORT; do   # never benchmark someone else's server on our port
+    if nc -z -G 1 127.0.0.1 "$p" 2>/dev/null; then echo "port $p is taken by another process" >&2; exit 1; fi
+  done
+  mkdir -p "$OUT"
+  case $1 in
+    es)
+      ES_JAVA_OPTS="-Xms${MEM_GB}g -Xmx${MEM_GB}g" "$ES_HOME/bin/elasticsearch" -d -p "$WD/es.pid" \
+        > "$OUT/es-stdout.log" 2>&1
+      PORT=$ES_PORT ;;
+    ryntar)
+      RYNTAR_DESTRUCTIVE_REQUIRES_NAME=false nohup "$RYNTAR_BIN" --http-addr 127.0.0.1:$RYNTAR_PORT \
+        --data-dir "$WD/ryntar-data" --memory-limit "${MEM_GB}GB" > "$OUT/ryntar-server.log" 2>&1 &
+      echo $! > "$WD/ryntar.pid"
+      PORT=$RYNTAR_PORT ;;
+    *) echo "engine: es or ryntar" >&2; exit 1 ;;
+  esac
+  wait_up "$PORT"
+  echo "$1 up on :$PORT"
+}
+
+race() {
+  local track=$1 engine=$2; shift 2
+  start "$engine"
+  esrally race --track="$track" --pipeline=benchmark-only --target-hosts="127.0.0.1:$PORT" \
+    --on-error=continue --report-format=markdown \
+    --report-file="$OUT/$track-$engine.md" --user-tags="engine:$engine,track:$track" "$@" \
+    || echo "race $track/$engine failed" >&2
+  echo "$track $engine store $(du -sh "$WD/$engine-data" | cut -f1)" >> "$OUT/store-size.txt"
+  stop
+}
+
+case ${1:-} in
+  start) start "${2:?engine}" ;;
+  stop) stop ;;
+  race) shift; race "$@" ;;
+  *) echo "usage: $0 start es|ryntar | stop | race TRACK es|ryntar [args]" >&2; exit 1 ;;
+esac
