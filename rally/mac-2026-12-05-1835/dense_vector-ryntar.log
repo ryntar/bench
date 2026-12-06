@@ -1,0 +1,25 @@
+ryntar up on :9312
+
+    ____        ____
+   / __ \____ _/ / /_  __
+  / /_/ / __ `/ / / / / /
+ / _, _/ /_/ / / / /_/ /
+/_/ |_|\__,_/_/_/\__, /
+                /____/
+
+[ERROR] Cannot race. There are other Rally processes running on this machine (PIDs: [62260, 62281, 62282]) but only one Rally benchmark is allowed to run at the same time.
+
+You can use --kill-running-processes flag to kill running processes automatically and allow Rally to continue to run a new benchmark. Otherwise, you need to manually kill them.
+
+[1mGetting further help:[0m
+*********************
+* Check the log files in /Users/doni/.rally/logs for errors.
+* Read the documentation at [4mhttps://esrally.readthedocs.io/en/2.13.0/[0m.
+* Ask a question on the forum at [4mhttps://discuss.elastic.co/tags/c/elastic-stack/elasticsearch/rally[0m.
+* Raise an issue at [4mhttps://github.com/elastic/rally/issues[0m and include the log files in /Users/doni/.rally/logs.
+
+-------------------------------
+[INFO] FAILURE (took 0 seconds)
+-------------------------------
+race dense_vector/ryntar failed
+/Users/doni/Documents/ryntar/ryntar-bench/rally/mac-2026-12-05-1835/.mac-run.sh: line 37: 63375 Terminated: 15          guard "$rally" "$track" "$engine"

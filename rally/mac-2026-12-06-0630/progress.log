@@ -1,0 +1,11 @@
+2026-12-06 06:30:43 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-06 06:30:43 START geonames/ryntar
+2026-12-06 07:51:39 END   geonames/ryntar ok in 80 min
+2026-12-06 07:51:39 START pmc/ryntar
+2026-12-06 08:04:14 END   pmc/ryntar ok in 12 min
+2026-12-06 08:04:14 START http_logs/ryntar
+2026-12-06 09:38:36 END   http_logs/ryntar ok in 94 min
+2026-12-06 09:38:36 START nested/ryntar
+2026-12-06 10:21:31 END   nested/ryntar ok in 42 min
+2026-12-06 10:21:31 START geopoint/ryntar
+2026-12-06 12:30:48 stopped by user: geopoint polygon-intersects-count-esql ~30 s per query

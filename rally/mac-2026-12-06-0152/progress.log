@@ -1,0 +1,5 @@
+2026-12-06 01:52:08 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-06 01:52:09 START geonames/ryntar
+2026-12-06 03:13:20 END   geonames/ryntar ok in 81 min
+2026-12-06 03:13:20 START pmc/ryntar
+2026-12-06 06:16:26 interrupted: pmc stuck on phrase (text dictionaries thrash the cache); fixing

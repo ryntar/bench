@@ -1,0 +1,4 @@
+geonames ryntar store 6.1G
+pmc ryntar store  41G
+http_logs ryntar store  50G
+nested ryntar store 5.3G

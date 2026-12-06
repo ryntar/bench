@@ -73,6 +73,18 @@ start() {
 }
 
 free_pct() { memory_pressure 2>/dev/null | awk '/free percentage/ {gsub("%", "", $NF); print $NF}'; }
+# Swap in use, MB. macOS compresses and swaps instead of failing allocations, so free memory alone does not show
+# an engine that outgrows its limit: the swap files fill the system disk and the OS then kills processes wholesale.
+swap_mb() { sysctl -n vm.swapusage | awk '{for (i = 1; i < NF; i++) if ($i == "used") {v = $(i + 2); sub("M", "", v); print int(v)}}'; }
+# Free space on the system disk (where the swap files live), GB.
+root_free_gb() { df -g / | awk 'NR == 2 {print $4}'; }
+# Physical footprint of the engine (resident + compressed + swapped), MB.
+footprint_mb() {
+  footprint -p "$1" 2>/dev/null | awk '{for (i = 1; i < NF; i++) if ($i == "Footprint:") {v = $(i + 1); u = $(i + 2); if (u ~ /^G/) v *= 1024; if (u ~ /^K/) v /= 1024; print int(v); exit}}'
+}
+MAX_SWAP_MB=${MAX_SWAP_MB:-6144}
+MIN_ROOT_GB=${MIN_ROOT_GB:-20}
+MAX_FOOTPRINT_MB=${MAX_FOOTPRINT_MB:-$((MEM_GB * 1024 * 2 + 2048))}
 
 # This Mac hangs (kernel panic) under memory pressure. The guard stops Rally and the engine before that
 # happens and leaves a LOWMEM marker that bench-all.sh treats as "stop the whole run".
@@ -80,13 +92,23 @@ guard() {  # rally_pid track engine
   local free
   while kill -0 "$1" 2>/dev/null; do
     free=$(free_pct)
-    if [ -n "$free" ] && [ "$free" -lt "$MIN_FREE_PCT" ]; then
-      echo "$(date '+%F %T') free memory ${free}% < ${MIN_FREE_PCT}%: aborting $2/$3" | tee "$OUT/$2-$3.LOWMEM" >&2
+    local why="" swap root fp epid
+    swap=$(swap_mb); root=$(root_free_gb)
+    epid=$(cat "$WD/$3.pid" 2>/dev/null || true)
+    fp=""; [ -n "$epid" ] && fp=$(footprint_mb "$epid")
+    if [ -n "$free" ] && [ "$free" -lt "$MIN_FREE_PCT" ]; then why="free memory ${free}% < ${MIN_FREE_PCT}%"
+    elif [ -n "$swap" ] && [ "$swap" -gt "$MAX_SWAP_MB" ]; then why="swap ${swap} MB > ${MAX_SWAP_MB} MB"
+    elif [ -n "$root" ] && [ "$root" -lt "$MIN_ROOT_GB" ]; then why="system disk free ${root} GB < ${MIN_ROOT_GB} GB"
+    elif [ -n "$fp" ] && [ "$fp" -gt "$MAX_FOOTPRINT_MB" ]; then why="$3 footprint ${fp} MB > ${MAX_FOOTPRINT_MB} MB"
+    fi
+    [ -n "$fp" ] && echo "$(date '+%T') $2/$3 footprint=${fp}MB swap=${swap}MB" >> "$OUT/$2-$3.mem.log"
+    if [ -n "$why" ]; then
+      echo "$(date '+%F %T') $why: aborting $2/$3" | tee "$OUT/$2-$3.LOWMEM" >&2
       pkill -f -- "--target-hosts=127.0.0.1:$PORT" || true
       stop
       return
     fi
-    sleep 5
+    sleep 15
   done
 }
 

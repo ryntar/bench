@@ -1,0 +1,2 @@
+geonames ryntar store 6.1G
+pmc ryntar store  39G

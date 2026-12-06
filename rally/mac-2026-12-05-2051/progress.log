@@ -1,0 +1,11 @@
+2026-12-05 20:51:08 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-05 20:51:08 START geonames/ryntar
+2026-12-05 22:13:31 END   geonames/ryntar ok in 82 min
+2026-12-05 22:13:31 START pmc/ryntar
+2026-12-05 23:47:31 END   pmc/ryntar ok in 94 min
+2026-12-05 23:47:31 START http_logs/ryntar
+2026-12-06 01:46:14 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-06 01:46:15 skip geonames/ryntar (report exists)
+2026-12-06 01:46:15 skip pmc/ryntar (report exists)
+2026-12-06 01:46:15 START http_logs/ryntar
+2026-12-06 01:51:34 interrupted: restarted from scratch with the memory fixes in mac-2026-12-06

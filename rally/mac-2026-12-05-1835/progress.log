@@ -1,0 +1,28 @@
+2026-12-05 18:35:27 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-05 18:35:27 START geonames/ryntar
+2026-12-05 19:40:39 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-05 19:40:39 START geonames/ryntar
+2026-12-05 19:45:47 END   geonames/ryntar FAILED in 5 min
+2026-12-05 19:45:47 START pmc/ryntar
+2026-12-05 19:55:08 END   pmc/ryntar FAILED in 9 min
+2026-12-05 19:55:08 START http_logs/ryntar
+2026-12-05 20:15:47 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-05 20:15:47 START geonames/ryntar
+2026-12-05 20:44:21 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-05 20:44:21 START geonames/ryntar
+2026-12-05 20:47:36 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-05 20:47:37 START geonames/ryntar
+2026-12-05 20:47:43 END   geonames/ryntar FAILED in 0 min
+2026-12-05 20:47:43 START pmc/ryntar
+2026-12-05 20:47:49 END   pmc/ryntar FAILED in 0 min
+2026-12-05 20:47:49 START http_logs/ryntar
+2026-12-05 20:47:55 END   http_logs/ryntar FAILED in 0 min
+2026-12-05 20:47:55 START nested/ryntar
+2026-12-05 20:48:01 END   nested/ryntar FAILED in 0 min
+2026-12-05 20:48:01 START geopoint/ryntar
+2026-12-05 20:48:07 END   geopoint/ryntar FAILED in 0 min
+2026-12-05 20:48:07 START dense_vector/ryntar
+2026-12-05 20:48:13 END   dense_vector/ryntar FAILED in 0 min
+2026-12-05 20:48:13 START nyc_taxis/ryntar
+2026-12-05 20:48:19 END   nyc_taxis/ryntar FAILED in 0 min
+2026-12-05 20:48:19 run finished

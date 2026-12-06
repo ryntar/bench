@@ -1,0 +1,7 @@
+geonames es store 2.8G
+pmc es store  20G
+http_logs es store  18G
+nested es store 3.3G
+geopoint es store 3.1G
+dense_vector es store 1.3G
+nyc_taxis es store  27G
