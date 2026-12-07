@@ -116,7 +116,7 @@ race() {
   local track=$1 engine=$2; shift 2
   start "$engine"
   esrally race --track="$track" --pipeline=benchmark-only --target-hosts="127.0.0.1:$PORT" \
-    --on-error=continue --report-format=markdown \
+    --on-error=continue --kill-running-processes --report-format=markdown \
     --report-file="$OUT/$track-$engine.md" --user-tags="engine:$engine,track:$track" "$@" &
   local rally=$!
   guard "$rally" "$track" "$engine" &
