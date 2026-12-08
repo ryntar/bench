@@ -2,13 +2,13 @@
 # Full Rally runs of ryntar and Elasticsearch on one Linux box (RunPod CPU pod, Ubuntu, root).
 #
 # From the Mac, copy the source (the repo is private) and this script:
-#   rsync -az --exclude target --exclude .git -e "ssh -p PORT" ~/Documents/ryntar/ryntar root@HOST:/root/
-#   scp -P PORT ~/Documents/ryntar/ryntar-bench/rally/pod-run.sh root@HOST:/root/
+#   rsync -az --exclude target --exclude .git -e "ssh -p PORT" ~/Documents/ryntar-main/ryntar root@HOST:/root/
+#   scp -P PORT ~/Documents/ryntar-main/bench/rally/pod-run.sh root@HOST:/root/
 # On the pod:
 #   bash pod-run.sh setup                 # packages, Rust, esrally, ES tarball, ryntar build
 #   nohup bash pod-run.sh run > run.log 2>&1 &   # all tracks, both engines
 # Back on the Mac, before stopping the pod (the container disk is erased):
-#   rsync -az -e "ssh -p PORT" root@HOST:/root/results/ ~/Documents/ryntar/ryntar-bench/rally/<date>/
+#   rsync -az -e "ssh -p PORT" root@HOST:/root/results/ ~/Documents/ryntar-main/bench/rally/<date>/
 #
 # Settings (environment):
 #   TRACKS        tracks to run, in order

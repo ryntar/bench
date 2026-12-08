@@ -1,4 +1,4 @@
-# ryntar-bench
+# bench
 
 Raw benchmark and prod-test results for [coredb](https://github.com/ryntar/ryntar).
 The analysis and conclusions live in `coredb/docs` (`bench.md`, `server-report.md`, `perf-*.md`, `cmp-*.md`).

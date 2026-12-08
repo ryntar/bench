@@ -20,7 +20,7 @@ run() {
   local log=$out/progress.log
   echo "$(date '+%F %T') run started: tracks [$TRACKS], engines [$ENGINES], MEM_GB=${MEM_GB:-4}" >> "$log"
   { sw_vers; sysctl -n machdep.cpu.brand_string hw.memsize; esrally --version
-    git -C "$HOME/Documents/ryntar/ryntar" rev-parse HEAD; df -h /Volumes/WD; } > "$out/environment.txt" 2>&1
+    git -C "$HOME/Documents/ryntar-main/ryntar" rev-parse HEAD; df -h /Volumes/WD; } > "$out/environment.txt" 2>&1
   for track in $TRACKS; do
     for engine in $ENGINES; do
       if [ -f "$out/$track-$engine.md" ]; then
