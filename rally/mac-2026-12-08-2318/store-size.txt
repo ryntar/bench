@@ -1,0 +1,7 @@
+geonames ryntar store 2.5G files=3358 api_bytes=723350566
+pmc ryntar store  15G files=474 api_bytes=16575229
+http_logs ryntar store  16G files=386 api_bytes=3411016195
+nested ryntar store 3.0G files=392 api_bytes=294319509
+geopoint ryntar store 2.4G files=406 api_bytes=480330390
+dense_vector ryntar store 1.1G files=15 api_bytes=19752
+nyc_taxis ryntar store  21G files=667 api_bytes=4568941023

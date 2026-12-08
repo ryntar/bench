@@ -1,0 +1,2 @@
+2026-12-08 23:02:01 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-08 23:02:01 START geonames/ryntar

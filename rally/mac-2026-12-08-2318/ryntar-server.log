@@ -1,0 +1,2 @@
+2026-12-08T20:56:11.041Z INFO  [core] catalog loaded indices=0 ms=0
+2026-12-08T20:56:11.042Z INFO  [core] ryntar-server listening addr="127.0.0.1:9312" version="9.5.7"
