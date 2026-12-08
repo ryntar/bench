@@ -124,7 +124,8 @@ race() {
   wait "$rally" || echo "race $track/$engine failed" >&2
   kill "$guard_pid" 2>/dev/null || true
   if [ -f "$OUT/$track-$engine.LOWMEM" ]; then rm -f "$OUT/$track-$engine.md"; fi
-  echo "$track $engine store $(du -sh "$WD/$engine-data" | cut -f1)" >> "$OUT/store-size.txt"
+  # measured while the engine still runs; file count and the engine's own figure help to spot a wrong reading
+  echo "$track $engine store $(du -sh "$WD/$engine-data" | cut -f1) files=$(find "$WD/$engine-data" -type f | wc -l | tr -d ' ') api_bytes=$(curl -s -m 20 "127.0.0.1:$PORT/_stats/store" | python3 -c 'import json,sys; print(json.load(sys.stdin)["_all"]["primaries"]["store"]["size_in_bytes"])' 2>/dev/null)" >> "$OUT/store-size.txt"
   stop
 }
 
