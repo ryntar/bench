@@ -1,0 +1,7 @@
+geonames es store 2.8G files=212 api_bytes=2974349191
+pmc es store  20G files=296 api_bytes=21015085020
+http_logs es store  18G files=518 api_bytes=18719904063
+nested es store 3.4G files=136 api_bytes=3560756301
+geopoint es store 3.2G files=227 api_bytes=3367421840
+dense_vector es store 1.3G files=85 api_bytes=1422144353
+nyc_taxis es store  26G files=251 api_bytes=28100301315

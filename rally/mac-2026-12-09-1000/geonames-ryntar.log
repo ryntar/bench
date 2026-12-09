@@ -1,0 +1,15 @@
+ryntar up on :9312
+
+    ____        ____
+   / __ \____ _/ / /_  __
+  / /_/ / __ `/ / / / / /
+ / _, _/ /_/ / / / /_/ /
+/_/ |_|\__,_/_/_/\__, /
+                /____/
+
+[INFO] Race id is [9559e742-7e30-471f-beb8-e521d530f522]
+
+----------------------------------
+[INFO] SUCCESS (took 4848 seconds)
+----------------------------------
+/Users/doni/Documents/ryntar-main/bench/rally/mac-2026-12-09-1000/.mac-run.sh: line 37: 23520 Terminated: 15          guard "$rally" "$track" "$engine"

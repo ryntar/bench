@@ -1,0 +1,16 @@
+2026-12-09 13:49:09 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [es], MEM_GB=4
+2026-12-09 13:49:09 START geonames/es
+2026-12-09 15:10:38 END   geonames/es ok in 81 min
+2026-12-09 15:10:38 START pmc/es
+2026-12-09 15:28:58 END   pmc/es ok in 18 min
+2026-12-09 15:28:58 START http_logs/es
+2026-12-09 16:55:46 END   http_logs/es ok in 86 min
+2026-12-09 16:55:46 START nested/es
+2026-12-09 17:25:24 END   nested/es ok in 29 min
+2026-12-09 17:25:24 START geopoint/es
+2026-12-09 17:36:10 END   geopoint/es ok in 10 min
+2026-12-09 17:36:10 START dense_vector/es
+2026-12-09 17:48:12 END   dense_vector/es ok in 12 min
+2026-12-09 17:48:12 START nyc_taxis/es
+2026-12-09 18:19:21 END   nyc_taxis/es ok in 31 min
+2026-12-09 18:19:21 run finished

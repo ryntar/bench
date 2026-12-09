@@ -1,0 +1,16 @@
+2026-12-09 10:00:18 run started: tracks [geonames pmc http_logs nested geopoint dense_vector nyc_taxis], engines [ryntar], MEM_GB=4
+2026-12-09 10:00:19 START geonames/ryntar
+2026-12-09 11:21:15 END   geonames/ryntar ok in 80 min
+2026-12-09 11:21:15 START pmc/ryntar
+2026-12-09 11:34:37 END   pmc/ryntar ok in 13 min
+2026-12-09 11:34:37 START http_logs/ryntar
+2026-12-09 12:52:06 END   http_logs/ryntar ok in 77 min
+2026-12-09 12:52:06 START nested/ryntar
+2026-12-09 13:19:44 END   nested/ryntar ok in 27 min
+2026-12-09 13:19:44 START geopoint/ryntar
+2026-12-09 13:28:18 END   geopoint/ryntar ok in 8 min
+2026-12-09 13:28:18 START dense_vector/ryntar
+2026-12-09 13:34:36 END   dense_vector/ryntar ok in 6 min
+2026-12-09 13:34:36 START nyc_taxis/ryntar
+2026-12-09 13:48:11 END   nyc_taxis/ryntar ok in 13 min
+2026-12-09 13:48:11 run finished
