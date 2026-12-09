@@ -18,3 +18,7 @@ Elastic's own benchmark tool, seven tracks: geonames, pmc, http_logs, nested, ge
 - `prodtest-results/<timestamp>/` — failure and restore scenario runs
 - `perf-results/<run>/` — large-scale load and query runs (ryntar vs Elasticsearch)
 - `bench/` — JSON output of the engine bench (`bench-*.json`) and of the server comparison (`server-bench*.json`)
+
+## Video
+
+`media/ryntar-vs-es.mp4` — 30-second summary of the benchmark against Elasticsearch.
