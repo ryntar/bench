@@ -1,0 +1,13 @@
+URL ?= http://sbg-ryntar:9200
+
+clean:
+	@true
+
+compile:
+	@true
+
+index:
+	@python3 ../_http/index.py $(URL) < $(CORPUS)
+
+serve:
+	@python3 -u ../_http/serve.py $(URL)

@@ -1,0 +1,43 @@
+{"n": 1, "times": [0.0028, 0.0001, 0.0001], "error": null}
+{"n": 2, "times": [0.0043, 0.0006, 0.0007], "error": null}
+{"n": 3, "times": [0.0024, 0.0008, 0.0007], "error": null}
+{"n": 4, "times": [0.0727, 0.0537, 0.0532], "error": null}
+{"n": 5, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 6, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 7, "times": [0.0466, 0.0452, 0.0446], "error": null}
+{"n": 8, "times": [0.0176, 0.0053, 0.0048], "error": null}
+{"n": 9, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 10, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 11, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 12, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 13, "times": [0.2741, 0.1365, 0.1383], "error": null}
+{"n": 14, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 15, "times": [0.1689, 0.1476, 0.1468], "error": null}
+{"n": 16, "times": [0.1827, 0.1676, 0.1649], "error": null}
+{"n": 17, "times": [0.3966, 0.3929, 0.3982], "error": null}
+{"n": 18, "times": [0.3796, 0.3861, 0.3805], "error": null}
+{"n": 19, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"illegal_argument_exception\", \"reason\": \"not supported by this server: scripts in [terms] aggregations\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", "}
+{"n": 20, "times": [0.0026, 0.0001, 0.0001], "error": null}
+{"n": 21, "times": [0.4448, 0.0153, 0.0152], "error": null}
+{"n": 22, "times": [0.0278, 0.017, 0.0167], "error": null}
+{"n": 23, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"script_exception\", \"reason\": \"compile error: expected [;] but found [Some(Id(\\\"s\\\"))]\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"node\": \"ryntar-"}
+{"n": 24, "times": [0.5258, 0.0407, 0.0162], "error": null}
+{"n": 25, "times": [0.0041, 0.0002, 0.0002], "error": null}
+{"n": 26, "times": [0.1059, 0.108, 0.1061], "error": null}
+{"n": 27, "times": [0.0003, 0.0002, 0.0003], "error": null}
+{"n": 28, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"illegal_argument_exception\", \"reason\": \"not supported by this server: scripts in [avg] aggregations\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", \"n"}
+{"n": 29, "times": [], "error": "untranslatable: Found 2 problems\nline 1:173: Unknown column [k]\nline 1:8: Unknown function [REGEXP_REPLACE], did you mean [REPLACE]?"}
+{"n": 30, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"illegal_argument_exception\", \"reason\": \"not supported by this server: scripts in [stats] aggregations\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", "}
+{"n": 31, "times": [0.1526, 0.0539, 0.0543], "error": null}
+{"n": 32, "times": [0.11, 0.0541, 0.0534], "error": null}
+{"n": 33, "times": [0.2984, 0.2947, 0.29], "error": null}
+{"n": 34, "times": [0.6199, 0.6019, 0.6007], "error": null}
+{"n": 35, "times": [0.594, 0.5999, 0.6106], "error": null}
+{"n": 36, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"illegal_argument_exception\", \"reason\": \"not supported by this server: scripts in [terms] aggregations\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", "}
+{"n": 37, "times": [0.0715, 0.0609, 0.0603], "error": null}
+{"n": 38, "times": [0.6168, 0.0314, 0.0297], "error": null}
+{"n": 39, "times": [0.0126, 0.0043, 0.0045], "error": null}
+{"n": 40, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"illegal_argument_exception\", \"reason\": \"not supported by this server: scripts in [terms] aggregations\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", "}
+{"n": 41, "times": [0.0888, 0.0086, 0.0083], "error": null}
+{"n": 42, "times": [0.0453, 0.0073, 0.0072], "error": null}
+{"n": 43, "times": [], "error": "{\"error\": {\"root_cause\": [{\"type\": \"illegal_argument_exception\", \"reason\": \"not supported by this server: scripts in [terms] aggregations\"}], \"type\": \"search_phase_execution_exception\", \"reason\": \"all shards failed\", \"phase\": \"query\", \"grouped\": true, \"failed_shards\": [{\"shard\": 0, \"index\": \"hits\", "}
