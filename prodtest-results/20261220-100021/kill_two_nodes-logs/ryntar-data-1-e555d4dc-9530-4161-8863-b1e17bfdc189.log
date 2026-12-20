@@ -1,0 +1,60 @@
+2026-12-20T04:17:33.668098638Z {"ts":"2026-12-20T04:17:33.667Z","level":"warn","module":"core","msg":"client API is open without authentication on a non-loopback address: restrict network access or configure credentials (RYNTAR_AUTH_FILE / RYNTAR_PASSWORD)","addr":"0.0.0.0:9200"}
+2026-12-20T04:17:33.668960561Z {"ts":"2026-12-20T04:17:33.668Z","level":"info","module":"core","msg":"cluster node started","id":"ryntar-data-1","roles":"data,coordinator"}
+2026-12-20T04:17:33.669083479Z {"ts":"2026-12-20T04:17:33.669Z","level":"info","module":"core","msg":"ryntar-server listening","addr":"0.0.0.0:9200","tls":false,"version":"9.5.7"}
+2026-12-20T04:17:33.736660386Z {"ts":"2026-12-20T04:17:33.736Z","level":"info","module":"core","msg":"shard recovery started","index":"medical_expense_2025_20250115083000","shard":0,"primary":true}
+2026-12-20T04:17:33.737107431Z {"ts":"2026-12-20T04:17:33.737Z","level":"info","module":"core","msg":"shard recovery started","index":"hedis_scorecard_2025_20250115083000","shard":0,"primary":true}
+2026-12-20T04:17:33.737420892Z {"ts":"2026-12-20T04:17:33.737Z","level":"info","module":"core","msg":"shard recovery started","index":"hedis_scorecard_2024_20240115083000","shard":0,"primary":true}
+2026-12-20T04:17:33.738068313Z {"ts":"2026-12-20T04:17:33.738Z","level":"info","module":"core","msg":"shard recovery started","index":"quality_operational_extended_2024_20240115083000","shard":0,"primary":true}
+2026-12-20T04:17:33.738112897Z {"ts":"2026-12-20T04:17:33.738Z","level":"info","module":"core","msg":"shard recovery started","index":"prodtest_writes","shard":1,"primary":true}
+2026-12-20T04:17:33.738142980Z {"ts":"2026-12-20T04:17:33.738Z","level":"info","module":"core","msg":"shard recovery started","index":"medical_expense_2024_20240115083000","shard":2,"primary":true}
+2026-12-20T04:17:33.738351482Z {"ts":"2026-12-20T04:17:33.738Z","level":"info","module":"core","msg":"shard recovery started","index":"provider_polygon_shape_2024_20240115083000","shard":0,"primary":true}
+2026-12-20T04:17:33.738581525Z {"ts":"2026-12-20T04:17:33.738Z","level":"info","module":"core","msg":"shard recovery started","index":"report_metrics_index_20250301000000","shard":2,"primary":true}
+2026-12-20T04:17:33.873290295Z {"ts":"2026-12-20T04:17:33.873Z","level":"info","module":"core","msg":"kv listening (Redis protocol)","addr":"0.0.0.0:6379","maxmemory":268435456,"persist":true}
+2026-12-20T04:17:33.974800241Z kv: a CPU quota of 2 of 10 CPUs: connections run on CPUs [6, 9]
+2026-12-20T04:17:34.176192287Z {"ts":"2026-12-20T04:17:34.175Z","level":"info","module":"core","msg":"kv primary on this node","offset":2999910}
+2026-12-20T04:17:34.786647180Z {"ts":"2026-12-20T04:17:34.782Z","level":"info","module":"core","msg":"shard recovery started","index":"hedis_scorecard_2024_20240115083000","shard":0,"primary":true}
+2026-12-20T04:17:35.213139444Z {"ts":"2026-12-20T04:17:35.212Z","level":"info","module":"core","msg":"shard recovery started","index":"hedis_scorecard_2025_20250115083000","shard":1,"primary":false}
+2026-12-20T04:17:35.423361346Z {"ts":"2026-12-20T04:17:35.422Z","level":"info","module":"core","msg":"shard recovery done","index":"medical_expense_2025_20250115083000","shard":0}
+2026-12-20T04:17:35.426716620Z {"ts":"2026-12-20T04:17:35.425Z","level":"info","module":"core","msg":"shard recovery done","index":"hedis_scorecard_2025_20250115083000","shard":0}
+2026-12-20T04:17:35.430670357Z {"ts":"2026-12-20T04:17:35.430Z","level":"info","module":"core","msg":"shard recovery done","index":"report_metrics_index_20250301000000","shard":2}
+2026-12-20T04:17:35.604984165Z {"ts":"2026-12-20T04:17:35.604Z","level":"info","module":"core","msg":"shard recovery done","index":"hedis_scorecard_2024_20240115083000","shard":0}
+2026-12-20T04:17:35.827467531Z {"ts":"2026-12-20T04:17:35.827Z","level":"info","module":"core","msg":"shard recovery done","index":"quality_operational_extended_2024_20240115083000","shard":0}
+2026-12-20T04:17:36.108420655Z {"ts":"2026-12-20T04:17:36.108Z","level":"info","module":"core","msg":"shard recovery started","index":"medical_expense_2024_20240115083000","shard":0,"primary":false}
+2026-12-20T04:17:36.108457530Z {"ts":"2026-12-20T04:17:36.108Z","level":"info","module":"core","msg":"shard recovery started","index":"medical_expense_2024_20240115083000","shard":2,"primary":true}
+2026-12-20T04:17:36.117394345Z {"ts":"2026-12-20T04:17:36.117Z","level":"info","module":"core","msg":"shard recovery done","index":"provider_polygon_shape_2024_20240115083000","shard":0}
+2026-12-20T04:17:36.157113967Z {"ts":"2026-12-20T04:17:36.157Z","level":"info","module":"core","msg":"journal replayed","index":"prodtest_writes","shard":1,"ops":65}
+2026-12-20T04:17:36.157169468Z {"ts":"2026-12-20T04:17:36.157Z","level":"info","module":"core","msg":"shard recovery done","index":"prodtest_writes","shard":1}
+2026-12-20T04:17:36.368858672Z {"ts":"2026-12-20T04:17:36.368Z","level":"info","module":"core","msg":"shard recovery done","index":"medical_expense_2024_20240115083000","shard":2}
+2026-12-20T04:17:36.517289750Z {"ts":"2026-12-20T04:17:36.517Z","level":"info","module":"core","msg":"shard recovery started","index":"prodtest_writes","shard":0,"primary":false}
+2026-12-20T04:17:36.694411286Z {"ts":"2026-12-20T04:17:36.694Z","level":"info","module":"core","msg":"shard recovery started","index":"provider_polygon_shape_2024_20240115083000","shard":0,"primary":true}
+2026-12-20T04:17:36.694716414Z {"ts":"2026-12-20T04:17:36.694Z","level":"info","module":"core","msg":"shard recovery started","index":"prodtest_writes","shard":1,"primary":false}
+2026-12-20T04:17:36.704188524Z {"ts":"2026-12-20T04:17:36.704Z","level":"warn","module":"core","msg":"shard recovery failed, retrying","index":"prodtest_writes","shard":1,"error":"[prodtest_writes][1] not a started primary on [ryntar-data-0]"}
+2026-12-20T04:17:36.873253627Z {"ts":"2026-12-20T04:17:36.873Z","level":"info","module":"core","msg":"shard recovery done","index":"hedis_scorecard_2024_20240115083000","shard":0}
+2026-12-20T04:17:36.903836724Z {"ts":"2026-12-20T04:17:36.903Z","level":"info","module":"core","msg":"shard recovery started","index":"provider_polygon_shape_2025_20250115083000","shard":0,"primary":false}
+2026-12-20T04:17:36.906389326Z {"ts":"2026-12-20T04:17:36.905Z","level":"warn","module":"core","msg":"shard recovery failed, retrying","index":"prodtest_writes","shard":1,"error":"[prodtest_writes][1] not a started primary on [ryntar-data-0]"}
+2026-12-20T04:17:37.256860622Z {"ts":"2026-12-20T04:17:37.256Z","level":"info","module":"core","msg":"shard recovery started","index":"provider_polygon_shape_2025_20250115083000","shard":2,"primary":false}
+2026-12-20T04:17:37.424891342Z {"ts":"2026-12-20T04:17:37.424Z","level":"info","module":"core","msg":"shard recovery started","index":"quality_operational_extended_2024_20240115083000","shard":0,"primary":false}
+2026-12-20T04:17:37.533008586Z {"ts":"2026-12-20T04:17:37.532Z","level":"info","module":"core","msg":"shard recovery done","index":"medical_expense_2024_20240115083000","shard":2}
+2026-12-20T04:17:37.565096652Z {"ts":"2026-12-20T04:17:37.564Z","level":"warn","module":"core","msg":"shard recovery failed, retrying","index":"prodtest_writes","shard":1,"error":"[prodtest_writes][1] not a started primary on [ryntar-data-0]"}
+2026-12-20T04:17:37.566151535Z {"ts":"2026-12-20T04:17:37.565Z","level":"warn","module":"core","msg":"shard recovery failed, retrying","index":"quality_operational_extended_2024_20240115083000","shard":0,"error":"[quality_operational_extended_2024_20240115083000][0] not a started primary on [ryntar-data-0]"}
+2026-12-20T04:17:37.800616113Z {"ts":"2026-12-20T04:17:37.800Z","level":"info","module":"core","msg":"shard recovery started","index":"quality_operational_extended_2024_20240115083000","shard":2,"primary":false}
+2026-12-20T04:17:37.800901407Z {"ts":"2026-12-20T04:17:37.800Z","level":"warn","module":"core","msg":"shard recovery failed, retrying","index":"quality_operational_extended_2024_20240115083000","shard":0,"error":"[quality_operational_extended_2024_20240115083000][0] not a started primary on [ryntar-data-0]"}
+2026-12-20T04:17:38.204302087Z {"ts":"2026-12-20T04:17:38.204Z","level":"info","module":"core","msg":"shard recovery done","index":"provider_polygon_shape_2024_20240115083000","shard":0}
+2026-12-20T04:17:38.361547062Z {"ts":"2026-12-20T04:17:38.361Z","level":"info","module":"core","msg":"shard recovery started","index":"report_metrics_index_20250301000000","shard":0,"primary":false}
+2026-12-20T04:17:38.361783939Z {"ts":"2026-12-20T04:17:38.361Z","level":"info","module":"core","msg":"shard recovery started","index":"report_metrics_index_20250301000000","shard":2,"primary":true}
+2026-12-20T04:17:38.361832523Z {"ts":"2026-12-20T04:17:38.361Z","level":"warn","module":"core","msg":"shard recovery failed, retrying","index":"quality_operational_extended_2024_20240115083000","shard":0,"error":"[quality_operational_extended_2024_20240115083000][0] not a started primary on [ryntar-data-0]"}
+2026-12-20T04:17:39.452675071Z {"ts":"2026-12-20T04:17:39.452Z","level":"info","module":"core","msg":"shard recovery done","index":"report_metrics_index_20250301000000","shard":2}
+2026-12-20T04:17:43.119644705Z {"ts":"2026-12-20T04:17:43.119Z","level":"info","module":"core","msg":"shard recovery done","index":"provider_polygon_shape_2025_20250115083000","shard":0}
+2026-12-20T04:17:48.311957753Z {"ts":"2026-12-20T04:17:48.311Z","level":"info","module":"core","msg":"shard recovery done","index":"provider_polygon_shape_2025_20250115083000","shard":2}
+2026-12-20T04:17:54.888926940Z {"ts":"2026-12-20T04:17:54.888Z","level":"info","module":"core","msg":"shard recovery done","index":"quality_operational_extended_2024_20240115083000","shard":2}
+2026-12-20T04:18:06.608841775Z {"ts":"2026-12-20T04:18:06.608Z","level":"info","module":"core","msg":"shard recovery started","index":"medical_expense_2025_20250115083000","shard":0,"primary":false}
+2026-12-20T04:18:13.898199012Z {"ts":"2026-12-20T04:18:13.898Z","level":"info","module":"core","msg":"shard recovery done","index":"prodtest_writes","shard":1}
+2026-12-20T04:18:14.545741799Z {"ts":"2026-12-20T04:18:14.545Z","level":"info","module":"core","msg":"shard recovery done","index":"medical_expense_2024_20240115083000","shard":0}
+2026-12-20T04:18:14.546530721Z {"ts":"2026-12-20T04:18:14.546Z","level":"info","module":"core","msg":"shard recovery done","index":"prodtest_writes","shard":0}
+2026-12-20T04:18:14.928171452Z {"ts":"2026-12-20T04:18:14.927Z","level":"info","module":"core","msg":"shard recovery started","index":"hedis_scorecard_2025_20250115083000","shard":0,"primary":false}
+2026-12-20T04:18:16.762961945Z {"ts":"2026-12-20T04:18:16.762Z","level":"info","module":"core","msg":"shard recovery done","index":"report_metrics_index_20250301000000","shard":0}
+2026-12-20T04:18:26.093668551Z {"ts":"2026-12-20T04:18:26.093Z","level":"info","module":"core","msg":"shard recovery done","index":"medical_expense_2025_20250115083000","shard":0}
+2026-12-20T04:18:26.768573328Z {"ts":"2026-12-20T04:18:26.768Z","level":"info","module":"core","msg":"shard recovery done","index":"hedis_scorecard_2025_20250115083000","shard":0}
+2026-12-20T04:18:30.996166535Z {"ts":"2026-12-20T04:18:30.995Z","level":"info","module":"core","msg":"shard recovery done","index":"hedis_scorecard_2025_20250115083000","shard":1}
+2026-12-20T04:18:36.404483526Z {"ts":"2026-12-20T04:18:36.404Z","level":"info","module":"core","msg":"shard recovery done","index":"quality_operational_extended_2024_20240115083000","shard":0}
+2026-12-20T04:19:13.796306962Z kv: other processes use CPUs [6, 9]: connections move to [7, 9]

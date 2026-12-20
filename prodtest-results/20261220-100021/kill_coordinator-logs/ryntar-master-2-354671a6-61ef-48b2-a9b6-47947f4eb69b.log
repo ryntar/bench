@@ -1,0 +1,7 @@
+2026-12-20T03:38:51.657165674Z {"ts":"2026-12-20T03:38:51.657Z","level":"warn","module":"core","msg":"client API is open without authentication on a non-loopback address: restrict network access or configure credentials (RYNTAR_AUTH_FILE / RYNTAR_PASSWORD)","addr":"0.0.0.0:9200"}
+2026-12-20T03:38:51.657590716Z {"ts":"2026-12-20T03:38:51.657Z","level":"info","module":"core","msg":"cluster node started","id":"ryntar-master-2","roles":"master"}
+2026-12-20T03:38:51.657596549Z {"ts":"2026-12-20T03:38:51.657Z","level":"info","module":"core","msg":"ryntar-server listening","addr":"0.0.0.0:9200","tls":false,"version":"9.5.7"}
+2026-12-20T04:10:27.947822046Z {"ts":"2026-12-20T04:10:27.947Z","level":"info","module":"core","msg":"raft: became leader","term":3}
+2026-12-20T04:13:32.515338669Z {"ts":"2026-12-20T04:13:32.512Z","level":"info","module":"core","msg":"routing change","index":"prodtest_writes","shard":0,"from":"p=None r=[] s=[] t=0","to":"p=Some(\"ryntar-data-1\") r=[\"ryntar-data-2\"] s=[] t=1"}
+2026-12-20T04:13:32.715281409Z {"ts":"2026-12-20T04:13:32.714Z","level":"info","module":"core","msg":"routing change","index":"prodtest_writes","shard":1,"from":"p=None r=[] s=[] t=0","to":"p=Some(\"ryntar-data-0\") r=[\"ryntar-data-1\"] s=[] t=1"}
+2026-12-20T04:13:32.901189795Z {"ts":"2026-12-20T04:13:32.900Z","level":"info","module":"core","msg":"routing change","index":"prodtest_writes","shard":2,"from":"p=None r=[] s=[] t=0","to":"p=Some(\"ryntar-data-2\") r=[\"ryntar-data-0\"] s=[] t=1"}

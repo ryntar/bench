@@ -1,0 +1,26 @@
+{"acknowledged":true}{"snapshot":{"snapshot":"full","uuid":"tdXoH5oBopHIwVAAAib7","repository":"prod","version_id":9111002,"version":"9.5.6-9.5.7","indices":["entities_search_20250301000000","hedis_scorecard_2024_20240115083000","hedis_scorecard_2025_20250115083000","medical_expense_2024_20240115083000","medical_expense_2025_20250115083000","provider_polygon_shape_2024_20240115083000","provider_polygon_shape_2025_20250115083000","quality_operational_extended_2024_20240115083000","quality_operational_extended_2025_20250115083000","report_metrics_index_20250301000000"],"data_streams":[],"include_global_state":true,"state":"SUCCESS","start_time":"2026-12-20T04:49:42.736Z","start_time_in_millis":1797742182736,"end_time":"2026-12-20T04:52:51.617Z","end_time_in_millis":1797742371617,"duration_in_millis":188881,"failures":[],"shards":{"total":20,"failed":0,"successful":20},"feature_states":[]}}These resources were kept due to the resource policy:
+[Secret] ryntar-cluster
+
+release "ryntar" uninstalled
+No resources found
+persistentvolumeclaim "data-ryntar-data-0" deleted
+persistentvolumeclaim "data-ryntar-data-1" deleted
+persistentvolumeclaim "data-ryntar-data-2" deleted
+persistentvolumeclaim "data-ryntar-data-3" deleted
+persistentvolumeclaim "data-ryntar-master-0" deleted
+persistentvolumeclaim "data-ryntar-master-1" deleted
+persistentvolumeclaim "data-ryntar-master-2" deleted
+NAME: ryntar
+LAST DEPLOYED: Sun Dec 20 10:55:54 2026
+NAMESPACE: ryntar
+STATUS: deployed
+REVISION: 1
+DESCRIPTION: Install complete
+TEST SUITE: None
+Waiting for 3 pods to be ready...
+Waiting for 2 pods to be ready...
+Waiting for 2 pods to be ready...
+Waiting for 1 pods to be ready...
+Waiting for 1 pods to be ready...
+statefulset rolling update complete 3 pods at revision ryntar-data-66d9d89866...
+{"acknowledged":true}{"snapshot":{"snapshot":"full","indices":["hedis_scorecard_2024_20240115083000","medical_expense_2025_20250115083000","quality_operational_extended_2024_20240115083000","report_metrics_index_20250301000000","provider_polygon_shape_2024_20240115083000","hedis_scorecard_2025_20250115083000","quality_operational_extended_2025_20250115083000","entities_search_20250301000000","medical_expense_2024_20240115083000","provider_polygon_shape_2025_20250115083000"],"shards":{"total":20,"failed":0,"successful":20}}}

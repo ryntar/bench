@@ -1,0 +1,1 @@
+{"acked": 28003, "missing_acked": 0, "ok": true, "primary": "ryntar-data-0.ryntar-data.ryntar.svc:6379"}

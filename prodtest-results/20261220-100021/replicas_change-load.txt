@@ -1,0 +1,6 @@
+http://192.168.147.2:30920 threads=8 cache=false: qps=2321 p50=1.19ms p95=4.38ms p99=9.55ms p99.9=37.23ms errors=0
+  aggs_filtered    qps=  346.2 p50=   0.86 p99=   6.19 p99.9=  25.94 err=0
+  aggs_heavy       qps=  230.9 p50=   2.05 p99=  14.70 p99.9=  36.38 err=0
+  fulltext         qps=  116.9 p50=   0.78 p99=   6.66 p99.9=  41.76 err=0
+  list50           qps= 1394.7 p50=   0.99 p99=   7.98 p99.9=  29.14 err=0
+  list50_owner     qps=  231.9 p50=   2.74 p99=  14.40 p99.9=  46.19 err=0

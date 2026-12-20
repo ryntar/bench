@@ -1,0 +1,2 @@
+statefulset.apps/ryntar-data scaled
+statefulset.apps/ryntar-data scaled

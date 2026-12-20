@@ -1,0 +1,4 @@
+2026-12-20T03:38:50.654660175Z {"ts":"2026-12-20T03:38:50.654Z","level":"warn","module":"core","msg":"client API is open without authentication on a non-loopback address: restrict network access or configure credentials (RYNTAR_AUTH_FILE / RYNTAR_PASSWORD)","addr":"0.0.0.0:9200"}
+2026-12-20T03:38:50.655398718Z {"ts":"2026-12-20T03:38:50.655Z","level":"info","module":"core","msg":"cluster node started","id":"ryntar-master-1","roles":"master"}
+2026-12-20T03:38:50.655467343Z {"ts":"2026-12-20T03:38:50.655Z","level":"info","module":"core","msg":"ryntar-server listening","addr":"0.0.0.0:9200","tls":false,"version":"9.5.7"}
+2026-12-20T03:38:58.394662751Z {"ts":"2026-12-20T03:38:58.394Z","level":"warn","module":"core","msg":"cleaning up broken-off restores failed","error":"list: HTTP 404: {\"error\":{\"code\":404,\"message\":\"Not Found\",\"errors\":[{\"domain\":\"global\",\"reason\":\"Not Found\",\"message\":\"Not Found\"}]}}\n"}

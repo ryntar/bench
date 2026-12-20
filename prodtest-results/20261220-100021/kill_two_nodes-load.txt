@@ -1,0 +1,7 @@
+http://192.168.147.2:30920 threads=8 cache=false: qps=1746 p50=2.87ms p95=10.23ms p99=28.47ms p99.9=124.73ms errors=150
+  error kinds: map[503:search_phase_execution_exception:150 partial:437]
+  aggs_filtered    qps=  260.4 p50=   2.29 p99=  25.38 p99.9= 111.29 err=24
+  aggs_heavy       qps=  175.1 p50=   4.38 p99=  32.01 p99.9= 114.74 err=16
+  fulltext         qps=   87.4 p50=   2.27 p99=  19.04 p99.9=  98.31 err=11
+  list50           qps= 1047.6 p50=   2.53 p99=  26.35 p99.9= 130.35 err=86
+  list50_owner     qps=  175.3 p50=   5.01 p99=  34.16 p99.9= 133.41 err=13

@@ -1,0 +1,2 @@
+statefulset.apps/ryntar-gcs scaled
+statefulset.apps/ryntar-gcs scaled

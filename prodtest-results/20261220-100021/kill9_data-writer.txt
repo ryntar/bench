@@ -1,0 +1,1 @@
+{"sent": 11600, "acked": 11200, "errors": {"http0": 2}}

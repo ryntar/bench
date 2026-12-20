@@ -1,0 +1,25 @@
+coordinator:
+  replicas: 1
+data:
+  resources:
+    limits:
+      memory: 2Gi
+destructiveRequiresName: false
+image:
+  tag: dev
+kv:
+  enabled: true
+  maxmemory: 256mb
+  shards: 2
+master:
+  resources:
+    limits:
+      memory: 512Mi
+    requests:
+      memory: 256Mi
+networkPolicy:
+  enabled: false
+podAnnotations:
+  rollout: "1797741097"
+service:
+  type: NodePort
