@@ -1,0 +1,9 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Apple M4
+17179869184
+esrally 2.13.0
+a9cae05c52ded1f44b3d29280702f7729168cd37
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk5s1   931Gi   404Gi   527Gi    44%    206k  5.5G    0%   /Volumes/WD

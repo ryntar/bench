@@ -4,25 +4,33 @@
 #   bench-all.sh status     progress: finished races, the current race, memory, disk
 #   bench-all.sh attach     watch the live Rally output (detach: Ctrl-b then d)
 #   bench-all.sh abort      stop the run and both engines
-# Settings: TRACKS, ENGINES (order: ES first), MEM_GB. A finished race (its report exists) is skipped,
+# Settings: TRACKS, ENGINES (order: ES first), MEM_GB, BY (track: both engines per track; engine: all tracks of
+# the first engine, then all of the next). A finished race (its report exists) is skipped,
 # so `launch` again after an interruption continues where it stopped.
 set -euo pipefail
 
 HERE=${HERE:-$(cd "$(dirname "$0")" && pwd)}
 TRACKS=${TRACKS:-"geonames pmc http_logs nested geopoint dense_vector nyc_taxis"}
 ENGINES=${ENGINES:-"es ryntar"}
+BY=${BY:-track}
 CURRENT=$HERE/current      # symlink to the results directory of the latest run
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"
 
 run() {
-  local out=$1
+  local out=$1 race
   export OUT=$out
   local log=$out/progress.log
   echo "$(date '+%F %T') run started: tracks [$TRACKS], engines [$ENGINES], MEM_GB=${MEM_GB:-4}" >> "$log"
   { sw_vers; sysctl -n machdep.cpu.brand_string hw.memsize; esrally --version
     git -C "$HOME/Documents/ryntar-main/ryntar" rev-parse HEAD; df -h /Volumes/WD; } > "$out/environment.txt" 2>&1
-  for track in $TRACKS; do
-    for engine in $ENGINES; do
+  local races="" track engine t e
+  if [ "$BY" = engine ]; then
+    for e in $ENGINES; do for t in $TRACKS; do races+=" $t/$e"; done; done
+  else
+    for t in $TRACKS; do for e in $ENGINES; do races+=" $t/$e"; done; done
+  fi
+  for race in $races; do
+      track=${race%/*} engine=${race#*/}
       if [ -f "$out/$track-$engine.md" ]; then
         echo "$(date '+%F %T') skip $track/$engine (report exists)" >> "$log"; continue
       fi
@@ -36,7 +44,6 @@ run() {
         return 1
       fi
       echo "$(date '+%F %T') END   $track/$engine $status in $(((SECONDS - t0) / 60)) min" >> "$log"
-    done
   done
   echo "$(date '+%F %T') run finished" >> "$log"
 }
@@ -54,7 +61,7 @@ launch() {
   # Run a frozen copy: bash reads a script while executing it, so editing this file mid-run would break the run.
   cp "$0" "$out/.bench-all.sh"; cp "$HERE/mac-run.sh" "$out/.mac-run.sh"
   tmux new-session -d -s bench \
-    "HERE='$HERE' TRACKS='$TRACKS' ENGINES='$ENGINES' MEM_GB='${MEM_GB:-4}' caffeinate -i bash '$out/.bench-all.sh' _run '$out'; echo; echo 'run ended, press Enter'; read -r"
+    "HERE='$HERE' TRACKS='$TRACKS' ENGINES='$ENGINES' BY='$BY' MEM_GB='${MEM_GB:-4}' caffeinate -i bash '$out/.bench-all.sh' _run '$out'; echo; echo 'run ended, press Enter'; read -r"
   echo "started in tmux session 'bench', results in $out"
   echo "progress: $0 status    live output: $0 attach"
 }
@@ -66,7 +73,7 @@ status() {
   tmux has-session -t bench 2>/dev/null && echo "state: RUNNING" || echo "state: not running"
   echo "--- races"
   cat "$out/progress.log" 2>/dev/null || true
-  local race cur
+  local race="" cur
   race=$(grep ' START ' "$out/progress.log" 2>/dev/null | tail -1 | awk '{print $4}' || true)
   cur=$out/${race/\//-}.log
   if [ -n "$race" ] && [ -f "$cur" ]; then
